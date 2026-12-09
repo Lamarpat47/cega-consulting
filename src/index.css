@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --color-cega-orange: #ea580c;
+  --color-cega-orange-dark: #d94806;
+  --color-cega-charcoal: #1f2937;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-gray-900 antialiased;
+  }
+}

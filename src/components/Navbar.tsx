@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import cegaLogo from '../assets/Gemini_Generated_Image_8e63de72c7ef95e4.jpeg'; // or .png depending on your file extension
 
 interface NavbarProps {
   currentPage: string;
@@ -38,18 +39,18 @@ export default function Navbar({ currentPage, setCurrentPage }: NavbarProps) {
   return (
     <header className="w-full sticky top-0 z-50 bg-white shadow-sm border-b border-gray-100">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
-        {/* Stacked CEGA CONSULTING Logo */}
+        {/* Logo and Brand Name */}
         <button
           type="button"
           onClick={() => setCurrentPage('accueil')}
-          className="flex flex-col items-start text-left cursor-pointer leading-none"
+          className="flex items-center gap-3 cursor-pointer text-left leading-none group"
         >
-          <span className="text-3xl font-black text-[#EA580C] tracking-tight">
-            CEGA
-          </span>
-          <span className="text-[11px] font-extrabold text-[#EA580C] tracking-[0.18em] uppercase mt-0.5">
-            CONSULTING
-          </span>
+          <img
+            src={cegaLogo}
+            alt="CEGA Consulting Logo"
+            className="h-12 w-auto object-contain transition-transform group-hover:scale-[1.02]"
+          />
+          
         </button>
 
         {/* Center Desktop Links */}
